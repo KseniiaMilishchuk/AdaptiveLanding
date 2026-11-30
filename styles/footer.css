@@ -1,0 +1,118 @@
+.footer {
+    margin-top: 200px;
+    background-color: var(--color-olive-dark);
+    opacity: 50%;
+    color: var(--color-bg-sand);
+    padding: 60px 0;
+    font-size: 16px;
+
+}
+.footer__container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 20px;
+}
+
+.footer__left-box {
+    grid-column: 1 / 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    font-weight: 500;
+    line-height: 150%;
+}
+
+.footer__list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.footer__copyright {
+    text-transform: capitalize;
+}
+.footer__right-box {
+    grid-column: 8 / 13;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-weight: 400;
+}
+.footer__social-media {
+    display: flex;
+    gap: 15px;
+}
+
+@media (max-width: 1200px) {
+    .footer {
+        margin-top: 130px;
+    }
+    .footer__container {
+        grid-template-columns: repeat(6, 1fr);
+        column-gap: 30px;
+    }
+    .footer__left-box {
+        grid-column: 1 / 4;
+    }
+    .footer__right-box {
+        grid-column: 4 / -1;
+    }
+}
+@media (max-width: 992px) {
+    .footer {
+        padding: 30px 0;
+        font-size: 14px;  
+    }
+    
+}
+@media (max-width: 756px) {
+    .footer__list {
+        flex-direction: column;
+        align-items: start;
+        gap: 20px;
+    }
+    .footer__copyright {
+        font-size: 12px;
+    }
+}
+@media (max-width: 576px) {
+    .footer {
+        margin-top: 100px;
+    }
+     .footer__container {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 10px;
+     }
+    .footer__left-box, 
+    .footer__right-box {
+        display: contents;
+    }
+    .footer__nav {
+        order: 1;
+
+    }
+    .footer__list {
+        font-size: 16px;
+        gap: 15px;
+        padding-bottom: 10px;
+    }
+    .footer__social-media {
+        order: 2;
+        padding-bottom: 30px;
+    }
+    .footer__link {
+        order: 3;
+        
+    }
+    .footer__link--email {
+        word-break: break-word;
+    }
+    .footer__copyright {
+        order: 4;
+        font-weight: 600;
+        font-size: 14px;
+        padding-block: 30px 10px;
+        text-align: center;
+    }
+}

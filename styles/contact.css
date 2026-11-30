@@ -1,0 +1,212 @@
+.content__contact {
+}
+.contact {
+    scroll-margin-top: 50px;
+}
+.contact__container {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 20px;
+}
+
+.contact__label {
+    position: absolute;
+    top: 0;
+    left: 40px;
+}
+
+.contact__info {
+    grid-column: 2 / 6;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.contact__top {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.contact__title {
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 110%;
+    letter-spacing: 5%;
+    text-transform: uppercase;
+    color: var(--color-olive-dark);
+}
+.contact__text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+}
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+
+.contact__input,
+.contact__textarea {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    color: var(--color-dark);
+    outline: none;
+}
+.contact__input {
+    border-bottom: 1px solid var(--color-gray-pale);
+    background-color: var(--color-bg-sand);
+    padding-bottom: 10px;
+}
+.contact__textarea {
+    margin-top: 30px;
+    resize: none;
+    max-height: 40px;
+    border-bottom: 1px solid var(--color-gray-pale);
+    background-color: var(--color-bg-sand);
+}
+
+.contact__input::placeholder,
+.contact__textarea::placeholder{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    color: #828282;
+    opacity: 1;
+}
+.contact__input:focus,
+.contact__textarea:focus {
+    
+    border-bottom: 1px solid var(--color-dark);
+}
+.contact__input:not(:placeholder-shown):valid{
+    border-bottom: 1px solid var(--color-olive-dark);
+    color: var(--color-olive-dark);
+}
+.contact__input:user-invalid {
+    border-bottom: 1px solid #EB5757;
+    color: #EB5757;
+}
+
+.contact__input[type="tel"]:not(:placeholder-shown):valid {
+    border-bottom: 1px solid var(--color-olive-dark);
+    color: var(--color-olive-dark);
+}
+.contact__input[type="tel"]:user-invalid {
+    border-bottom: 1px solid #EB5757;
+    color: #EB5757;
+ } /* не працює цей код */
+.contact__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 60px;
+    max-width: 280px;
+    width: 100%;
+    padding: 0 15px;
+    margin-top: 20px;
+
+    font-weight: 600;
+    font-size: 15px;line-height: 130%;
+    letter-spacing: 15%;
+    text-transform: uppercase;
+    color: var(--color-bg-light);
+    background-color: var(--color-dark);
+    transition: all 0.5s ease 0s;
+}
+.contact__button:hover {
+    color: var(--color-dark);
+    background-color: var(--color-bg-sand);
+    border: 1px solid var(--color-dark);
+}
+.contact__media {
+    grid-column: 7 / -1;
+    height: 100%;
+    width: 100%;
+    min-width: 0;
+    align-self: stretch;
+}
+.contact__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 85% center;
+    
+}
+
+@media (max-width: 1200px) {
+    .contact__container {
+        grid-template-columns: repeat(6, 1fr);
+        column-gap: 30px;
+    }
+
+    .contact__label {
+        display: none;
+    }
+    .contact__info {
+        grid-column: 1 / 4;
+    }
+    .contact__title {
+        font-size: 34px;
+    }
+    .contact__media {
+        grid-column: 4 / -1;
+    }
+    .contact__image {
+        object-position: center center;
+    }
+}
+@media (max-width: 992px) {
+    .contact__info {
+        gap: 20px;
+    }
+    .contact__top {
+        gap: 10px;
+    }
+    .contact__title {
+        font-size: var(--title-size);
+        line-height: var(--title-line-height);
+    }
+    
+}
+@media (max-width: 756px) {
+    .contact__info {
+        grid-column: 1 / -1;
+    }
+    .contact__text {
+        max-width: 400px;
+    }
+    .contact__form {
+
+    }
+    .contact__media {
+        display: none;
+    }
+}
+@media (max-width: 576px) {
+    .contact__text {
+        font-size: var(--text-size);
+    }
+    .contact__form {
+        gap: 25px;
+    }
+    .contact__input,
+    .contact__textarea {
+        font-size: 14px;
+        line-height: 150%;
+    }
+    .contact__textarea {
+        margin-top: 20px;
+    }
+    .contact__input::placeholder,
+    .contact__textarea::placeholder{
+        font-size: 14px;
+        line-height: 150%;
+    }   
+    .contact__button {
+        margin-top: 5px;
+    }
+}
