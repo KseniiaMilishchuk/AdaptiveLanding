@@ -23,3 +23,5 @@ To view the project locally:
    git clone https://github.com/KseniiaMilishchuk/AdaptiveLanding.git
    ```
 2. Open `index.html` in your browser or launch it using the Live Server extension in VS Code.
+
+Testing merge and new branch
