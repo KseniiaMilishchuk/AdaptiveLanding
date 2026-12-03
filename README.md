@@ -1,4 +1,4 @@
-# Adaptive Eco-product Landing Page
+# Adaptive Eco-product (WMW) Landing Page
 
 A fully responsive landing page built to practice adaptive web design, flexible layouts, and cross-device compatibility across desktop, tablet, and mobile screens.
 
@@ -24,4 +24,3 @@ To view the project locally:
    ```
 2. Open `index.html` in your browser or launch it using the Live Server extension in VS Code.
 
-Testing merge and new branch
