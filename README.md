@@ -1,4 +1,4 @@
-# Adaptive Witch of mountain winds Landing Page
+# Adaptive Eco-product Landing Page
 
 A fully responsive landing page built to practice adaptive web design, flexible layouts, and cross-device compatibility across desktop, tablet, and mobile screens.
 
